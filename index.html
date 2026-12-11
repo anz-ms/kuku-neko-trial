@@ -1823,7 +1823,7 @@ window.KUKU_REACTIONS=[{"happy":"data:image/webp;base64,UklGRkytAABXRUJQVlA4WAoA
   function elapsed(){return game?performance.now()-game.started-game.pausedMs-(game.pauses.size?performance.now()-game.pauseAt:0):0;}
   function showTrialEnd(){
     closeModal();clearGame();screen='trialEnd';
-    shell(`<main id="main" tabindex="-1" class="screen"><section class="countdown-panel trial-end" aria-labelledby="trial-end-title"><h1 id="trial-end-title">体験版は、ここまでです。</h1><p>１〜３のだんを あそんでくれて ありがとう！</p><p>製品版では ４〜９のだん、ぶんしょう、60秒チャレンジ、81問マラソンも あそべるよ。</p><p>製品版をお楽しみください。</p><button class="btn btn-primary" data-action="home">ホームへ</button></section></main>`);
+    shell(`<main id="main" tabindex="-1" class="screen"><section class="countdown-panel trial-end" aria-labelledby="trial-end-title"><h1 id="trial-end-title">体験版は、ここまでです。</h1><p>１〜３のだんを あそんでくれて ありがとう！</p><p>製品版では ４〜９のだん、ぶんしょう、60秒チャレンジ、81問マラソンも あそべるよ。</p><p>製品版をお楽しみください。</p><p>つづきは 製品版で あそべるよ。</p><a class="btn btn-primary" href="https://mizs.booth.pm/items/9153641" target="_blank" rel="noopener">製品版はこちら（BOOTHで見る）</a><button class="btn btn-primary" data-action="home">ホームへ</button></section></main>`);
     document.getElementById('main')?.focus();
   }
   function start(mode,dan,retryQs,orderOverride){
